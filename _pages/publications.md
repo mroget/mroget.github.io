@@ -1,10 +1,11 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
-years: [2025, 2024, 2023, 2022, 2020]
+title: Publications
+years: [2026, 2025, 2024, 2023, 2022, 2020]
 nav: true
 nav_order: 1
+pdf: true 
 ---
 <!-- _pages/publications.md -->
 <div class="publications">

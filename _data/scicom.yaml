@@ -1,3 +1,52 @@
+- title: <a href="https://iccmm.cmb.ac.lk/2026/cqcm-main/">CQCM 2026</a>
+  type: map
+  year: 2026
+  slides: ../revealjs/QWQubitization/index.html
+  contents:
+    - name: Place
+      value: Colombo, Sri Lanka
+    - name: Date
+      value: November 2026
+    - name: Description
+      value: Colombo Quantum Computing Meetup's presentation on Szegedy quantum walks.
+
+- title: <a href="https://quantmedtech.pplx.app/">Quantum meets Medtech</a>
+  type: map
+  year: 2026
+  poster: poster_QPSP.pdf
+  contents:
+    - name: Place
+      value: Perth, Australia
+    - name: Date
+      value: November 2026
+    - name: Description
+      value: Poster presentation at the Quantum meets Medtech event.
+
+
+- title: <a href="https://qce.quantum.ieee.org/2026/">IEEE quantum week</a>
+  type: map
+  year: 2026
+  poster: poster_QPSP.pdf
+  contents:
+    - name: Place
+      value: Toronto, Canada
+    - name: Date
+      value: September 2026
+    - name: Description
+      value: IEEE quantum week poster presentation
+
+- title: PhD presentation
+  type: map
+  year: 2025
+  slides: slides_final.pdf
+  contents:
+    - name: Place
+      value: Marseille, France
+    - name: Date
+      value: July 2025
+    - name: Description
+      value: Viva for my PhD.
+
 - title: <a href='https://www.slam.unina.it/qsqw2025/programme/'>QSQW 2025</a>
   type: map
   year: 2025

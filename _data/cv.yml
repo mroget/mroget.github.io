@@ -1,12 +1,15 @@
 - title: General Information
-  type: map
+  type: head_map
+  image: /assets/img/prof_pic.jpg
   contents:
     - name: Full Name
       value: Mathieu Roget
-    - name: Date of Birth
+    - name: Date of Birth 
       value: 19th July 1998
     - name: Languages
       value: French, English
+    - name: Academic webpage
+      value: <a href="https://mroget.github.io/"> https://mroget.github.io/ </a>
 
 - title: Education
   type: time_table
